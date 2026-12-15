@@ -15,6 +15,7 @@ import streamlit.components.v1 as components
 import almacen
 import fuentes_datos
 import modelo_riesgo
+import sngr_afectacion
 from cantones_costa import CANTONES_COSTA
 from ecuador_perfil import ECUADOR_PERFIL
 
@@ -25,6 +26,7 @@ importlib.reload(almacen)
 importlib.reload(fuentes_datos)
 fuentes_datos._ULTIMO_BUENO.update(_ultimo_bueno)
 importlib.reload(modelo_riesgo)
+importlib.reload(sngr_afectacion)
 from modelo_riesgo import CANTONES, PESOS, UMBRALES, ENSO_MAX_AMPLIFICACION, construir_registros  # noqa: E402
 
 # Se fija 1.105.2: desde 1.113 los workers son módulos ES y el navegador los bloquea
@@ -108,6 +110,30 @@ def _era5_json():
         return (Path(__file__).with_name("era5_sst_anom.json")).read_text(encoding="utf-8")
     except OSError:
         return "{}"
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def _sngr_datos():
+    """Afectación oficial por cantón (SNGR), leída de sngr_afectacion.json; {} si todavía no existe."""
+    return sngr_afectacion.cargar()
+
+
+def _sngr_json():
+    """Datos de la SNGR en JSON para el visor (solo lo que se dibuja: cifras por cantón, etiquetas y fecha de corte)."""
+    datos = _sngr_datos()
+    if not datos.get("cantones"):
+        return "{}"
+    carga = {
+        "corte": datos.get("corte"),
+        "indicadores": {k: list(v) for k, v in sngr_afectacion.INDICADORES.items()},
+        "cantones": {
+            nombre: {k: reg.get(k, 0) for k in ("provincia", "impactadas", "afectadas", "damnificadas", "familias", "familias_afectadas",
+                                                 "familias_damnificadas", "fallecidos", "heridos", "viviendas_afectadas",
+                                                 "viviendas_destruidas", "albergados", "eventos")}
+            for nombre, reg in datos["cantones"].items()
+        },
+    }
+    return json.dumps(carga, ensure_ascii=False, separators=(",", ":"))
 
 
 CESIUM_HTML_TEMPLATE = """
@@ -217,6 +243,14 @@ CESIUM_HTML_TEMPLATE = """
       </optgroup>
       <optgroup label="Mar (Copernicus ERA5)">
         <option value="era5">Anomalía de temp. del mar (ERA5, mensual)</option>
+      </optgroup>
+      <optgroup label="Afectación oficial El Niño 2026 (SNGR)">
+        <option value="sngr_impactadas">Personas impactadas por cantón</option>
+        <option value="sngr_familias">Hogares (familias) afectados por cantón</option>
+        <option value="sngr_damnificadas">Personas damnificadas por cantón</option>
+        <option value="sngr_fallecidos">Fallecidos por cantón</option>
+        <option value="sngr_viviendas_afectadas">Viviendas afectadas por cantón</option>
+        <option value="sngr_albergados">Personas en albergues por cantón</option>
       </optgroup>
       <optgroup label="Pronóstico estacional CCSR/IRI">
         <option value="c_pr">CCSR/IRI Precipitación (CFSv2)</option>
@@ -455,6 +489,89 @@ CESIUM_HTML_TEMPLATE = """
       ' °C</b> · Niño 1+2: <b>' + (ix.n12 >= 0 ? '+' : '') + ix.n12 + ' °C</b></div>' +
       '<small>Promedio mensual frente a 1991-2020, resolución 0,25°. Es observación del mes ya cerrado (llega con unos días de retraso), no un pronóstico. ' +
       'ERA5, Copernicus Climate Change Service (C3S).</small>';
+    viewer.scene.requestRender();
+  }
+  // Afectación oficial por el Evento El Niño (SNGR): cifras por cantón de los informes de situación (sngr_afectacion.json).
+  // Cada cantón se pinta según el indicador elegido; el MÁS afectado va en rojo (el resto, de amarillo a naranja).
+  const SNGR = __SNGR__;
+  const fuenteSngr = new Cesium.CustomDataSource('sngr-afectacion');
+  viewer.dataSources.add(fuenteSngr);
+  const COLORES_SNGR = ['#fde68a', '#fbbf24', '#fb923c', '#ea580c'];
+  function quitarSngr() { fuenteSngr.entities.removeAll(); }
+  function escHtml(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
+  function miles(n) { return Math.round(n).toLocaleString('es-EC'); }
+  function fichaSngr(nombre, d) {
+    const fila = function (t, v) { return '<tr><td>' + t + '</td><td style="text-align:right"><b>' + miles(v || 0) + '</b></td></tr>'; };
+    return '<table style="font-size:13px;line-height:1.5">' +
+      fila('Personas impactadas', d.impactadas) + fila('· afectadas', d.afectadas) + fila('· damnificadas', d.damnificadas) +
+      fila('Familias (hogares) afectadas y damnificadas', d.familias) + fila('Fallecidos', d.fallecidos) + fila('Heridos', d.heridos) +
+      fila('Viviendas afectadas', d.viviendas_afectadas) + fila('Viviendas destruidas', d.viviendas_destruidas) +
+      fila('En albergues temporales', d.albergados) + fila('Eventos adversos', d.eventos) + '</table>' +
+      '<p style="font-size:11px;color:#64748b">SNGR, corte ' + escHtml(SNGR.corte || '') + '. Cifras sujetas a variación.</p>';
+  }
+  function ponerSngr(ind) {
+    quitarSngr();
+    const datos = SNGR.cantones || {};
+    const etiqueta = (SNGR.indicadores[ind] || [ind, ''])[0];
+    const valores = Object.keys(datos).map(function (n) { return [n, datos[n][ind] || 0]; })
+      .filter(function (e) { return e[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
+    const mas = valores.length ? valores[0] : null;
+    // cortes de las 4 clases (cuartiles de los cantones con dato, sin el más afectado, que va aparte en rojo)
+    const resto = valores.slice(1).map(function (e) { return e[1]; }).sort(function (a, b) { return a - b; });
+    const corte = function (q) { return resto.length ? resto[Math.min(resto.length - 1, Math.floor(q * resto.length))] : 0; };
+    const cortes = [corte(0.25), corte(0.5), corte(0.75)];
+    const clase = function (v) { return v <= cortes[0] ? 0 : (v <= cortes[1] ? 1 : (v <= cortes[2] ? 2 : 3)); };
+    LISTA_CANTONES.forEach(function (c) {
+      const d = datos[c.n];
+      const v = d ? (d[ind] || 0) : null;
+      const esMas = !!mas && c.n === mas[0];
+      let color, alfa;
+      if (v === null) { color = '#94a3b8'; alfa = 0.12; }
+      else if (v === 0) { color = '#e2e8f0'; alfa = 0.25; }
+      else if (esMas) { color = '#dc2626'; alfa = 0.8; }
+      else { color = COLORES_SNGR[clase(v)]; alfa = 0.68; }
+      const col = Cesium.Color.fromCssColorString(color);
+      c.r.forEach(function (anillo) {
+        const pos = Cesium.Cartesian3.fromDegreesArray(anillo);
+        fuenteSngr.entities.add({
+          name: c.n, description: d ? fichaSngr(c.n, d) : 'Sin dato en los informes de la SNGR.',
+          polygon: { hierarchy: new Cesium.PolygonHierarchy(pos), height: 0, material: col.withAlpha(alfa), outline: false }
+        });
+        const cerrado = pos.concat([pos[0]]);
+        if (esMas) {
+          fuenteSngr.entities.add({ polyline: { positions: cerrado, width: 8, clampToGround: true, material: Cesium.Color.BLACK.withAlpha(0.6) } });
+          fuenteSngr.entities.add({ polyline: { positions: cerrado, width: 4, clampToGround: true, material: col } });
+        } else if (v !== null) {
+          fuenteSngr.entities.add({ polyline: { positions: cerrado, width: 1.2, clampToGround: true, material: Cesium.Color.WHITE.withAlpha(0.55) } });
+        }
+      });
+    });
+    // Rótulos de los 5 cantones con más afectación (el primero, en rojo)
+    valores.slice(0, 5).forEach(function (e, i) {
+      const c = LISTA_CANTONES.filter(function (x) { return x.n === e[0]; })[0];
+      if (!c) { return; }
+      fuenteSngr.entities.add({
+        position: Cesium.Cartesian3.fromDegrees(c.c[0], c.c[1]),
+        label: { text: (i === 0 ? '▲ ' : '') + c.n + String.fromCharCode(10) + miles(e[1]), font: '700 14px sans-serif', fillColor: Cesium.Color.WHITE,
+                 showBackground: true, backgroundColor: i === 0 ? Cesium.Color.fromCssColorString('#b91c1c').withAlpha(0.92) : Cesium.Color.BLACK.withAlpha(0.6),
+                 verticalOrigin: Cesium.VerticalOrigin.BOTTOM, pixelOffset: new Cesium.Cartesian2(0, -6),
+                 disableDepthTestDistance: Number.POSITIVE_INFINITY }
+      });
+    });
+    let leyenda = '<b>' + escHtml(etiqueta) + '</b>';
+    if (mas) {
+      leyenda += '<div><span class="sw" style="background:#dc2626"></span><b style="display:inline">Más afectado: ' + escHtml(mas[0]) + ' (' + miles(mas[1]) + ')</b></div>';
+      const rangos = [[1, cortes[0]], [cortes[0] + 1, cortes[1]], [cortes[1] + 1, cortes[2]], [cortes[2] + 1, resto.length ? resto[resto.length - 1] : 0]];
+      rangos.forEach(function (r, i) {
+        if (r[1] >= r[0]) { leyenda += '<div><span class="sw" style="background:' + COLORES_SNGR[i] + '"></span>' + miles(r[0]) + ' – ' + miles(r[1]) + '</div>'; }
+      });
+      leyenda += '<div><span class="sw" style="background:#94a3b8;opacity:.4"></span>Sin dato / sin afectación</div>';
+    } else {
+      leyenda += '<div>Sin cantones con este indicador en el último informe.</div>';
+    }
+    leyenda += '<small>Secretaría Nacional de Gestión de Riesgos (SNGR), informes de situación del Evento El Niño desde el 29/08/2026. ' +
+      'Corte: ' + escHtml(SNGR.corte || 's/d') + '. Cifras sujetas a variación por el levantamiento continuo. Haz clic en un cantón para ver su ficha.</small>';
+    leyendaNoaa.innerHTML = leyenda;
     viewer.scene.requestRender();
   }
   let capaSusc = null;
@@ -854,6 +971,7 @@ CESIUM_HTML_TEMPLATE = """
     quitarModis();
     quitarSusc();
     quitarEra5();
+    quitarSngr();
     fuenteGfs.entities.removeAll();
     fuenteCcsr.entities.removeAll();
     boxFecha.style.display = 'none';
@@ -865,6 +983,11 @@ CESIUM_HTML_TEMPLATE = """
       leyendaNoaa.style.display = 'block';
       ponerSusc();
       viewer.camera.flyTo({ destination: Cesium.Rectangle.fromDegrees(-81.1, -3.2, -78.6, 1.2), duration: 1.5 });
+    } else if (sel.indexOf('sngr_') === 0) {
+      if (!SNGR.cantones) { setEstado('La afectación oficial de la SNGR no está disponible en este despliegue.'); return; }
+      leyendaNoaa.style.display = 'block';
+      ponerSngr(sel.slice(5));
+      viewer.camera.flyTo({ destination: Cesium.Rectangle.fromDegrees(-81.6, -4.3, -77.6, 1.7), duration: 1.5 });
     } else if (sel === 'era5') {
       if (!ERA5.meses || !ERA5.meses.length) { setEstado('La capa ERA5 no está disponible en este despliegue.'); return; }
       leyendaNoaa.style.display = 'block';
@@ -1263,6 +1386,7 @@ def render_cesium(df, alto=560):
         .replace("__RIESGOS__", json.dumps(riesgos, ensure_ascii=False, separators=(",", ":")))
         .replace("__SUSC__", _susceptibilidad_uri())
         .replace("__ERA5__", _era5_json())
+        .replace("__SNGR__", _sngr_json())
     )
     components.html(html, height=alto, scrolling=False)
 
@@ -1504,6 +1628,7 @@ st.sidebar.caption(
     "Topografía: © colaboradores de OpenStreetMap, SRTM | © OpenTopoMap (CC-BY-SA)  \n"
     "Imagen: © Esri, Maxar, Earthstar Geographics  \n"
     "Predicción: NOAA GFS (vía Open-Meteo) y NOAA nowCOAST  \n"
+    "Afectación por El Niño 2026: Secretaría Nacional de Gestión de Riesgos (SNGR), informes de situación  \n"
     "Susceptibilidad a inundación: Copernicus DEM GLO-30 © ESA (AWS Open Data)  \n"
     "Temperatura del mar: ERA5 © Copernicus Climate Change Service (C3S), datos mensuales  \n"
     "ENSO: NOAA CPC (ONI, Niño) · INOCAR (informe ERFEN) · CIIFEN (boletín El Niño/La Niña)  \n"
@@ -1587,6 +1712,136 @@ st.dataframe(
         "alerta": "Alerta", "horizonte": "Pronóstico",
     },
 )
+
+# ==========================================
+# 6b. AFECTACIÓN OFICIAL POR EL EVENTO EL NIÑO (SNGR), POR CANTÓN
+# ==========================================
+def _n(valor):
+    """Entero con punto de miles: 28916 -> «28.916»."""
+    return f"{int(round(valor)):,}".replace(",", ".")
+
+
+# Columnas de la tabla estadística: (texto del encabezado, clave en sngr_afectacion.json)
+COLUMNAS_SNGR = [
+    ("Fallecidos", "fallecidos"), ("Heridos", "heridos"), ("Personas afectadas", "afectadas"),
+    ("Personas damnificadas", "damnificadas"), ("Personas impactadas", "impactadas"),
+    ("Familias afectadas", "familias_afectadas"), ("Familias damnificadas", "familias_damnificadas"),
+    ("Familias (hogares) en total", "familias"), ("Viviendas afectadas", "viviendas_afectadas"),
+    ("Viviendas destruidas", "viviendas_destruidas"), ("En albergues", "albergados"), ("Eventos", "eventos"),
+]
+
+
+def tabla_afectacion(cantones, nombres, indicador, estudio):
+    """DataFrame por cantón ordenado de mayor a menor según el indicador. ``estudio`` marca con ★ los cantones del modelo."""
+    filas = []
+    for nombre in nombres:
+        reg = cantones.get(nombre)
+        if not reg:
+            continue
+        fila = {"Cantón": nombre, "Provincia": reg["provincia"], "Estudio": "★" if nombre in estudio else ""}
+        fila.update({titulo: sngr_afectacion.valor(reg, clave) for titulo, clave in COLUMNAS_SNGR})
+        fila["_orden"] = sngr_afectacion.valor(reg, indicador)
+        fila["_desempate"] = sngr_afectacion.valor(reg, "impactadas")
+        filas.append(fila)
+    df = pd.DataFrame(filas)
+    if df.empty:
+        return df
+    return df.sort_values(["_orden", "_desempate"], ascending=False).reset_index(drop=True)
+
+
+def estilo_canton_mas_afectado(df_visible, nombre_max):
+    """Pinta de rojo la fila del cantón más afectado (el resto, sin color)."""
+    def _fila(fila):
+        if nombre_max and fila["Cantón"] == nombre_max:
+            return ["background-color: #DC2626; color: white; font-weight: bold;"] * len(fila)
+        return [""] * len(fila)
+    formatos = {titulo: _n for titulo, _ in COLUMNAS_SNGR}
+    return df_visible.style.apply(_fila, axis=1).format(formatos)
+
+
+st.subheader("🌧️ Afectación oficial por el Evento El Niño 2026 (SNGR)")
+SNGR_DATOS = _sngr_datos()
+if not SNGR_DATOS.get("cantones"):
+    st.info("Todavía no hay datos de afectación oficial. Se generan con `python actualizar_sngr.py` a partir de los informes de situación de la SNGR.")
+else:
+    cant_sngr = SNGR_DATOS["cantones"]
+    nombres_estudio = [ALIAS_MODELO_A_BUSCADOR.get(c["canton"], c["canton"]) for c in CANTONES]
+    claves_ind = list(sngr_afectacion.INDICADORES)
+    ind_sel = st.selectbox(
+        "Indicador para ordenar y resaltar", claves_ind, index=0, key="ind_sngr",
+        format_func=lambda k: sngr_afectacion.INDICADORES[k][0],
+    )
+    costa = list(cant_sngr)
+    total = {k: sum(sngr_afectacion.valor(cant_sngr[n], k) for n in costa)
+             for k in ("impactadas", "familias", "damnificadas", "fallecidos", "albergados", "viviendas_afectadas")}
+    m1, m2, m3, m4, m5 = st.columns(5)
+    m1.metric("Personas impactadas (Costa)", _n(total["impactadas"]))
+    m2.metric("Hogares (familias)", _n(total["familias"]))
+    m3.metric("Personas damnificadas", _n(total["damnificadas"]))
+    m4.metric("Fallecidos", _n(total["fallecidos"]))
+    m5.metric("En albergues", _n(total["albergados"]))
+
+    cortes = {p: f.get("corte") for p, f in (SNGR_DATOS.get("fuentes") or {}).items() if p != "nacional" and f.get("corte")}
+    st.caption(
+        f"Fuente: Secretaría Nacional de Gestión de Riesgos (SNGR), informes de situación provinciales del Evento El Niño "
+        f"(desde el 29/08/2026). Último corte: **{SNGR_DATOS.get('corte', 's/d')}**. Suma de las 7 provincias de la Costa "
+        f"({len(costa)} cantones con registro). Cortes por provincia: "
+        + " · ".join(f"{p}: {c}" for p, c in sorted(cortes.items()))
+        + ". Las cifras están sujetas a variación por el levantamiento continuo de información."
+    )
+
+    pestana_estudio, pestana_costa = st.tabs([f"⭐ Cantones del estudio ({len(nombres_estudio)})", f"🗺️ Toda la Costa ({len(costa)})"])
+    for pestana, nombres, titulo in ((pestana_estudio, nombres_estudio, "los cantones del estudio"), (pestana_costa, costa, "toda la Costa")):
+        with pestana:
+            df_sngr = tabla_afectacion(cant_sngr, nombres, ind_sel, nombres_estudio)
+            if df_sngr.empty:
+                st.info("Estos cantones no tienen registro en los informes de la SNGR.")
+                continue
+            max_nombre = sngr_afectacion.mas_afectado(cant_sngr, ind_sel, entre=nombres)
+            if max_nombre:
+                r = cant_sngr[max_nombre]
+                st.error(
+                    f"🔴 **Cantón más afectado en {titulo}: {max_nombre}** ({r['provincia']}) — "
+                    f"{_n(sngr_afectacion.valor(r, ind_sel))} · {sngr_afectacion.INDICADORES[ind_sel][0].lower()}. "
+                    f"En total: {_n(r['impactadas'])} personas impactadas, {_n(r['familias'])} familias, "
+                    f"{_n(r['fallecidos'])} fallecidos, {_n(r['viviendas_afectadas'])} viviendas afectadas."
+                )
+            visible = df_sngr.drop(columns=["_orden", "_desempate"])
+            if pestana is pestana_estudio:
+                visible = visible.drop(columns=["Estudio"])
+            alto = min(35 * (len(visible) + 1) + 3, 600)
+            st.dataframe(estilo_canton_mas_afectado(visible, max_nombre), use_container_width=True, hide_index=True, height=alto)
+
+            top = df_sngr.head(12).iloc[::-1]
+            fig_s = go.Figure(go.Bar(
+                x=top["_orden"], y=top["Cantón"], orientation="h",
+                marker_color=["#DC2626" if c == max_nombre else "#F59E0B" for c in top["Cantón"]],
+                text=[_n(v) for v in top["_orden"]], textposition="outside",
+            ))
+            fig_s.update_layout(
+                title=f"{sngr_afectacion.INDICADORES[ind_sel][0]} · los {len(top)} cantones más afectados (rojo: el primero)",
+                height=max(260, 28 * len(top) + 90), margin=dict(l=20, r=40, t=50, b=20),
+                paper_bgcolor="#E5E7EB", plot_bgcolor="#F9FAFB", xaxis=dict(visible=False),
+            )
+            st.plotly_chart(fig_s, use_container_width=True)
+
+    with st.expander("ℹ️ Cómo leer estas cifras (glosario SNGR)"):
+        st.markdown(
+            """
+- **Personas afectadas:** sufrieron daños indirectos o leves, sin perder su vivienda.
+- **Personas damnificadas:** perdieron o tuvieron daño grave en su vivienda o sus bienes y necesitan apoyo. Es lo más parecido a
+  «desplazados» que publica la SNGR.
+- **Personas impactadas** = afectadas + damnificadas (así lo define cada informe).
+- **Familias (hogares):** la SNGR cuenta *familias*, no hogares del censo. «Familias en total» suma afectadas y damnificadas.
+- **En albergues:** personas en alojamientos temporales *abiertos* (informe nacional); cierran y abren a diario.
+- **Cantón más afectado:** el de mayor valor del indicador elegido (por defecto, personas impactadas); en empate manda la cifra de impactadas.
+- Los datos salen de la tabla «Detalle de afectaciones por cantones» de cada informe provincial; al leerlos, se comprueba que
+  la suma de los cantones coincide con el total del propio informe. Manabí puede ir con un corte anterior al de las demás
+  provincias; los informes cantonales (p. ej. San Vicente) se actualizan antes que el provincial.
+- Capa en el mapa: *Afectación oficial El Niño 2026 (SNGR)* en el selector de capas del visor. No es el índice de riesgo del modelo:
+  es lo que ya ocurrió, reportado oficialmente.
+"""
+        )
 
 # ==========================================
 # 7. HISTÓRICO (SQLite local)

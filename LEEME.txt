@@ -1,0 +1,17 @@
+AFECTACIÓN OFICIAL POR EL NIÑO (SNGR) — paquete para subir a rfacevedo/monitoreo-enso-ecuador (rama main)
+
+1) Sube estos 6 archivos (arrástralos juntos) en https://github.com/rfacevedo/monitoreo-enso-ecuador/upload/main
+   - app.py                 (reemplaza el existente)
+   - README.md              (reemplaza el existente)
+   - sngr_afectacion.py     (nuevo)
+   - actualizar_sngr.py     (nuevo)
+   - sngr_afectacion.json   (nuevo; cifras con corte 14-dic-2026)
+   - test_sngr.py           (nuevo)
+   Mensaje de commit sugerido: "Afectación oficial por El Niño (SNGR) por cantón: capa del visor y tabla"
+
+2) Workflow (GitHub no deja subirlo por la carga normal):
+   Add file > Create new file, nombre: .github/workflows/actualizar_sngr.yml
+   y pega el contenido de github_workflows/actualizar_sngr.yml. No necesita secretos.
+   Luego, en Actions > "Actualizar afectación oficial por El Niño (SNGR)" > Run workflow, para probarlo una vez.
+
+3) Streamlit Cloud redespliega solo en 1-2 minutos (si no, "Reboot app").

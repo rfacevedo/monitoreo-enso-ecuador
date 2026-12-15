@@ -46,7 +46,15 @@ Proyecto GeoCiencias — Mentor: Raúl Acevedo.
   con el Copernicus DEM GLO-30 (altura, relieve local, pendiente y cercanía al mar/estuario; requiere `rasterio`, `scipy`, `Pillow`).
   Es terreno, no pronóstico: indica *dónde* se inunda con más facilidad; el modelo por cantón dice *cuándo*. Adaptada del
   análisis ponderado de `geotif.py`, reemplazando los ráster simulados por datos reales. Indicativa, sin validar con inundaciones reales.
-- `test_fuentes_modelo.py` — pruebas sin red: `python -m unittest test_fuentes_modelo -v`.
+- `sngr_afectacion.py` + `actualizar_sngr.py` + `sngr_afectacion.json` + `.github/workflows/actualizar_sngr.yml` — **afectación oficial por el Evento
+  El Niño 2026, por cantón**. Lee los informes de situación provinciales de la Secretaría Nacional de Gestión de Riesgos (SNGR; tabla «Detalle de
+  afectaciones por cantones»): eventos, fallecidos, heridos, personas afectadas y damnificadas, familias (hogares), viviendas y, del informe nacional,
+  personas en albergues. Comprueba que la suma de los cantones coincide con el «Total general» del propio informe y, si un PDF cambia de formato,
+  conserva los datos anteriores de esa provincia y lo anota en `avisos`. Se muestra como **capa del visor** («Afectación oficial El Niño 2026 (SNGR)»:
+  el cantón más afectado va en rojo, el resto de amarillo a naranja) y como **tabla estadística** con el cantón más afectado en rojo (pestañas: los 8
+  cantones del estudio y toda la Costa). Se renueva dos veces al día con GitHub Actions; a mano: `python actualizar_sngr.py` (necesita `pdftotext`,
+  del paquete poppler). Es lo que **ya ocurrió**, reportado oficialmente, no el índice de riesgo del modelo; las cifras están sujetas a variación.
+- `test_fuentes_modelo.py`, `test_sngr.py` — pruebas sin red: `python -m unittest test_fuentes_modelo test_sngr -v`.
 
 ## Ejecutar
 ```bash
