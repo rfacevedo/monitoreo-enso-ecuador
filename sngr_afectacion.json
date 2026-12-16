@@ -445,13 +445,13 @@
   },
   "Esmeraldas": {
    "afectadas": 2714,
-   "albergados": 17,
+   "albergados": 5,
    "damnificadas": 12608,
    "eventos": 84,
    "fallecidos": 0,
    "familias": 8854,
    "familias_afectadas": 1400,
-   "familias_albergadas": 7,
+   "familias_albergadas": 5,
    "familias_damnificadas": 7454,
    "ha_afectadas": 20.0,
    "ha_perdidas": 3.0,
@@ -1357,13 +1357,13 @@
   },
   "San Vicente": {
    "afectadas": 5410,
-   "albergados": 645,
+   "albergados": 565,
    "damnificadas": 5032,
    "eventos": 11,
    "fallecidos": 8,
    "familias": 3850,
    "familias_afectadas": 1468,
-   "familias_albergadas": 171,
+   "familias_albergadas": 130,
    "familias_damnificadas": 2382,
    "ha_afectadas": 0,
    "ha_perdidas": 0,
@@ -1661,9 +1661,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.28-SDTO_14122026_14h53.pdf"
   },
   "nacional": {
-   "corte": "2026-12-15 15:30",
-   "sitrep": 147,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_147_Lluvias_29082026_al_15122026_15h30.pdf"
+   "corte": "2026-12-16 10:30",
+   "sitrep": 148,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_148_Lluvias_29082026_al_16122026_10h30.pdf"
   }
  }
 }
