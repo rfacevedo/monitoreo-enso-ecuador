@@ -1,8 +1,8 @@
 {
  "avisos": [
-  "Guayas: Gnral. AntonioElizalde (Bucay)",
-  "Guayas: la suma de «impactadas» (64608) no coincide con el total del informe (64800)",
-  "Guayas: la suma de «afectadas» (49089) no coincide con el total del informe (49271)",
+  "Guayas: Gnral. Antonio Elizalde (Bucay)",
+  "Guayas: la suma de «impactadas» (64612) no coincide con el total del informe (64804)",
+  "Guayas: la suma de «afectadas» (49093) no coincide con el total del informe (49275)",
   "Guayas: la suma de «damnificadas» (15519) no coincide con el total del informe (15529)"
  ],
  "cantones": {
@@ -29,17 +29,17 @@
    "afectadas": 2032,
    "albergados": 0,
    "damnificadas": 1536,
-   "eventos": 30,
+   "eventos": 37,
    "fallecidos": 0,
    "familias": 1497,
    "familias_afectadas": 709,
    "familias_albergadas": 0,
    "familias_damnificadas": 788,
    "ha_afectadas": 837.0,
-   "ha_perdidas": 1387.0,
+   "ha_perdidas": 1431.0,
    "heridos": 0,
    "impactadas": 3568,
-   "nombre_sngr": "AlfredoBaquerizoMoreno(Jujan)",
+   "nombre_sngr": "Alfredo Baquerizo Moreno (Jujan)",
    "provincia": "Guayas",
    "viviendas_afectadas": 842,
    "viviendas_destruidas": 0
@@ -73,7 +73,7 @@
    "familias_afectadas": 617,
    "familias_albergadas": 15,
    "familias_damnificadas": 2632,
-   "ha_afectadas": 58.0,
+   "ha_afectadas": 96.0,
    "ha_perdidas": 0,
    "heridos": 0,
    "impactadas": 7839,
@@ -305,7 +305,7 @@
    "ha_perdidas": 0,
    "heridos": 0,
    "impactadas": 50,
-   "nombre_sngr": "Crnel. MarcelinoMaridueña",
+   "nombre_sngr": "Crnel. Marcelino Maridueña",
    "provincia": "Guayas",
    "viviendas_afectadas": 17,
    "viviendas_destruidas": 0
@@ -314,14 +314,14 @@
    "afectadas": 3553,
    "albergados": 0,
    "damnificadas": 0,
-   "eventos": 67,
+   "eventos": 69,
    "fallecidos": 0,
    "familias": 941,
    "familias_afectadas": 941,
    "familias_albergadas": 0,
    "familias_damnificadas": 0,
-   "ha_afectadas": 2600.22,
-   "ha_perdidas": 4311.81,
+   "ha_afectadas": 2618.22,
+   "ha_perdidas": 4370.81,
    "heridos": 0,
    "impactadas": 3553,
    "nombre_sngr": "Daule",
@@ -409,7 +409,7 @@
    "afectadas": 20,
    "albergados": 0,
    "damnificadas": 0,
-   "eventos": 7,
+   "eventos": 10,
    "fallecidos": 0,
    "familias": 5,
    "familias_afectadas": 5,
@@ -434,7 +434,7 @@
    "familias_afectadas": 1953,
    "familias_albergadas": 0,
    "familias_damnificadas": 1,
-   "ha_afectadas": 174.6,
+   "ha_afectadas": 1031.3,
    "ha_perdidas": 0,
    "heridos": 0,
    "impactadas": 6845,
@@ -485,7 +485,7 @@
    "afectadas": 3038,
    "albergados": 0,
    "damnificadas": 2315,
-   "eventos": 159,
+   "eventos": 169,
    "fallecidos": 9,
    "familias": 2050,
    "familias_afectadas": 1067,
@@ -523,13 +523,13 @@
    "afectadas": 64,
    "albergados": 0,
    "damnificadas": 0,
-   "eventos": 4,
+   "eventos": 5,
    "fallecidos": 0,
    "familias": 16,
    "familias_afectadas": 16,
    "familias_albergadas": 0,
    "familias_damnificadas": 0,
-   "ha_afectadas": 18.0,
+   "ha_afectadas": 30.0,
    "ha_perdidas": 4.0,
    "heridos": 0,
    "impactadas": 64,
@@ -751,7 +751,7 @@
    "afectadas": 3856,
    "albergados": 0,
    "damnificadas": 2834,
-   "eventos": 92,
+   "eventos": 93,
    "fallecidos": 0,
    "familias": 3362,
    "familias_afectadas": 1381,
@@ -768,9 +768,9 @@
   },
   "Mocache": {
    "afectadas": 311,
-   "albergados": 106,
+   "albergados": 102,
    "damnificadas": 59,
-   "eventos": 10,
+   "eventos": 11,
    "fallecidos": 3,
    "familias": 112,
    "familias_afectadas": 94,
@@ -827,14 +827,14 @@
    "afectadas": 3716,
    "albergados": 0,
    "damnificadas": 5899,
-   "eventos": 24,
+   "eventos": 27,
    "fallecidos": 0,
    "familias": 3874,
    "familias_afectadas": 1841,
    "familias_albergadas": 0,
    "familias_damnificadas": 2033,
-   "ha_afectadas": 734.5,
-   "ha_perdidas": 32.6,
+   "ha_afectadas": 1130.5,
+   "ha_perdidas": 292.3,
    "heridos": 0,
    "impactadas": 9615,
    "nombre_sngr": "Muisne",
@@ -1027,7 +1027,7 @@
    "ha_perdidas": 83.0,
    "heridos": 0,
    "impactadas": 7056,
-   "nombre_sngr": "PedroCarbo",
+   "nombre_sngr": "Pedro Carbo",
    "provincia": "Guayas",
    "viviendas_afectadas": 1620,
    "viviendas_destruidas": 0
@@ -1169,7 +1169,7 @@
    "afectadas": 140,
    "albergados": 0,
    "damnificadas": 56,
-   "eventos": 22,
+   "eventos": 24,
    "fallecidos": 2,
    "familias": 59,
    "familias_afectadas": 42,
@@ -1194,11 +1194,11 @@
    "familias_afectadas": 494,
    "familias_albergadas": 0,
    "familias_damnificadas": 1099,
-   "ha_afectadas": 264.3,
-   "ha_perdidas": 109.5,
+   "ha_afectadas": 305.05,
+   "ha_perdidas": 141.22,
    "heridos": 0,
    "impactadas": 3926,
-   "nombre_sngr": "Quininde",
+   "nombre_sngr": "Quinindé",
    "provincia": "Esmeraldas",
    "viviendas_afectadas": 1379,
    "viviendas_destruidas": 0
@@ -1232,7 +1232,7 @@
    "familias_afectadas": 0,
    "familias_albergadas": 0,
    "familias_damnificadas": 2564,
-   "ha_afectadas": 43.22,
+   "ha_afectadas": 93.86,
    "ha_perdidas": 0,
    "heridos": 0,
    "impactadas": 4665,
@@ -1293,7 +1293,7 @@
    "ha_perdidas": 2565.21,
    "heridos": 0,
    "impactadas": 12130,
-   "nombre_sngr": "Salitre (UrbinaJado)",
+   "nombre_sngr": "Salitre (urbina Jado)",
    "provincia": "Guayas",
    "viviendas_afectadas": 1541,
    "viviendas_destruidas": 0
@@ -1312,7 +1312,7 @@
    "ha_perdidas": 5213.4,
    "heridos": 0,
    "impactadas": 3299,
-   "nombre_sngr": "Samborondon",
+   "nombre_sngr": "Samborond ón",
    "provincia": "Guayas",
    "viviendas_afectadas": 0,
    "viviendas_destruidas": 1
@@ -1327,11 +1327,11 @@
    "familias_afectadas": 693,
    "familias_albergadas": 0,
    "familias_damnificadas": 15,
-   "ha_afectadas": 514.5,
+   "ha_afectadas": 513.5,
    "ha_perdidas": 1444.9,
    "heridos": 0,
    "impactadas": 996,
-   "nombre_sngr": "San JacintoDe Yaguachi",
+   "nombre_sngr": "San Jacinto De Yaguachi",
    "provincia": "Guayas",
    "viviendas_afectadas": 185,
    "viviendas_destruidas": 0
@@ -1394,29 +1394,29 @@
    "viviendas_destruidas": 0
   },
   "Santa Elena": {
-   "afectadas": 7231,
+   "afectadas": 7284,
    "albergados": 0,
-   "damnificadas": 255,
-   "eventos": 105,
+   "damnificadas": 327,
+   "eventos": 111,
    "fallecidos": 4,
-   "familias": 2335,
-   "familias_afectadas": 2238,
+   "familias": 2379,
+   "familias_afectadas": 2254,
    "familias_albergadas": 0,
-   "familias_damnificadas": 97,
-   "ha_afectadas": 1.91,
+   "familias_damnificadas": 125,
+   "ha_afectadas": 2.23,
    "ha_perdidas": 77.9,
    "heridos": 0,
-   "impactadas": 7486,
+   "impactadas": 7611,
    "nombre_sngr": "SantaElena",
    "provincia": "Santa Elena",
-   "viviendas_afectadas": 1863,
-   "viviendas_destruidas": 4
+   "viviendas_afectadas": 2020,
+   "viviendas_destruidas": 7
   },
   "Santa Lucía": {
    "afectadas": 675,
    "albergados": 50,
    "damnificadas": 657,
-   "eventos": 26,
+   "eventos": 27,
    "fallecidos": 1,
    "familias": 635,
    "familias_afectadas": 331,
@@ -1470,20 +1470,20 @@
    "viviendas_destruidas": 7
   },
   "Simón Bolívar": {
-   "afectadas": 2770,
+   "afectadas": 2774,
    "albergados": 0,
    "damnificadas": 0,
-   "eventos": 27,
+   "eventos": 28,
    "fallecidos": 0,
-   "familias": 716,
-   "familias_afectadas": 716,
+   "familias": 717,
+   "familias_afectadas": 717,
    "familias_albergadas": 0,
    "familias_damnificadas": 0,
    "ha_afectadas": 76.0,
-   "ha_perdidas": 344.0,
+   "ha_perdidas": 350.0,
    "heridos": 0,
-   "impactadas": 2770,
-   "nombre_sngr": "Simon Bolivar",
+   "impactadas": 2774,
+   "nombre_sngr": "Simón Bolivar",
    "provincia": "Guayas",
    "viviendas_afectadas": 573,
    "viviendas_destruidas": 0
@@ -1587,7 +1587,7 @@
    "afectadas": 670,
    "albergados": 50,
    "damnificadas": 0,
-   "eventos": 25,
+   "eventos": 26,
    "fallecidos": 0,
    "familias": 207,
    "familias_afectadas": 207,
@@ -1622,7 +1622,7 @@
    "viviendas_destruidas": 0
   }
  },
- "corte": "2026-12-15 16:03",
+ "corte": "2026-12-16 17:34",
  "evento": "Evento El Niño 2026 (lluvias desde el 29 de agosto de 2026)",
  "fuentes": {
   "El Oro": {
@@ -1631,19 +1631,19 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_34_Lluvias_El_Oro_29082026_al_15122026_16h03.pdf"
   },
   "Esmeraldas": {
-   "corte": "2026-12-15 15:55",
-   "sitrep": 94,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe_de_Situacion_Provincial_Lluvias_El_Nino_No_94_Esmeraldas_15_12_2026_15H55.pdf"
+   "corte": "2026-12-16 16:29",
+   "sitrep": 95,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe_de_Situacion_Provincial_Lluvias_El_Nino_No_95_Esmeraldas_16_12_2026_16H30.pdf"
   },
   "Guayas": {
-   "corte": "2026-12-15 15:35",
-   "sitrep": 53,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_53_Lluvias_Guayas_29082026_al_15122026_16h50-1.pdf"
+   "corte": "2026-12-16 15:40",
+   "sitrep": 54,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_54_Lluvias_Guayas_29082026_al_16122026_16h50.pdf"
   },
   "Los Ríos": {
-   "corte": "2026-12-15 13:34",
-   "sitrep": 45,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_45_Lluvias_Los_Rios_29082026_al_15122026_13h34.pdf"
+   "corte": "2026-12-16 14:26",
+   "sitrep": 46,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_46_Lluvias_Los_Rios_29082026_al_16122026_14h26.pdf"
   },
   "Manabí": {
    "corte": "2026-12-11 14:53",
@@ -1651,9 +1651,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_36_Lluvias_Manabi_29082026_al_11122026_14h53.pdf"
   },
   "Santa Elena": {
-   "corte": "2026-12-15 15:37",
-   "sitrep": 37,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_37_Lluvias_Santa_Elena_29082026_al_15122026_15h37.pdf"
+   "corte": "2026-12-16 17:34",
+   "sitrep": 38,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_38_Lluvias_Santa_Elena_29082026_al_16122026_17h34.pdf"
   },
   "Santo Domingo de los Tsáchilas": {
    "corte": "2026-12-14 14:53",
@@ -1661,9 +1661,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.28-SDTO_14122026_14h53.pdf"
   },
   "nacional": {
-   "corte": "2026-12-16 10:30",
-   "sitrep": 148,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_148_Lluvias_29082026_al_16122026_10h30.pdf"
+   "corte": "2026-12-16 15:30",
+   "sitrep": 149,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_149_Lluvias_29082026_al_16122026_15h30.pdf"
   }
  }
 }
