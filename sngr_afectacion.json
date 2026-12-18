@@ -129,7 +129,7 @@
    "fallecidos": 2,
    "familias": 13904,
    "familias_afectadas": 3593,
-   "familias_albergadas": 57,
+   "familias_albergadas": 56,
    "familias_damnificadas": 10311,
    "ha_afectadas": 134.0,
    "ha_perdidas": 332.0,
@@ -769,7 +769,7 @@
   },
   "Mocache": {
    "afectadas": 311,
-   "albergados": 102,
+   "albergados": 101,
    "damnificadas": 59,
    "eventos": 11,
    "fallecidos": 3,
@@ -1567,7 +1567,7 @@
   },
   "Ventanas": {
    "afectadas": 354,
-   "albergados": 49,
+   "albergados": 43,
    "damnificadas": 876,
    "eventos": 26,
    "fallecidos": 0,
@@ -1662,9 +1662,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.30-SDTO_17122026_15h07.pdf"
   },
   "nacional": {
-   "corte": "2026-12-17 15:30",
-   "sitrep": 151,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_151_Lluvias_29082026_al_17122026_15h30.pdf"
+   "corte": "2026-12-18 10:30",
+   "sitrep": 152,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_152_Lluvias_29082026_al_18122026_10h30.pdf"
   }
  }
 }
