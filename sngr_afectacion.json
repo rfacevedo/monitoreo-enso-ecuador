@@ -89,7 +89,7 @@
    "afectadas": 9,
    "albergados": 0,
    "damnificadas": 4,
-   "eventos": 10,
+   "eventos": 11,
    "fallecidos": 0,
    "familias": 7,
    "familias_afectadas": 6,
@@ -656,23 +656,23 @@
    "viviendas_destruidas": 0
   },
   "Las Lajas": {
-   "afectadas": 54,
+   "afectadas": 72,
    "albergados": 0,
-   "damnificadas": 95,
+   "damnificadas": 138,
    "eventos": 9,
    "fallecidos": 0,
-   "familias": 85,
-   "familias_afectadas": 25,
+   "familias": 116,
+   "familias_afectadas": 34,
    "familias_albergadas": 0,
-   "familias_damnificadas": 60,
+   "familias_damnificadas": 82,
    "ha_afectadas": 54.0,
    "ha_perdidas": 13.1,
    "heridos": 0,
-   "impactadas": 149,
+   "impactadas": 210,
    "nombre_sngr": "LasLajas",
    "provincia": "El Oro",
-   "viviendas_afectadas": 85,
-   "viviendas_destruidas": 0
+   "viviendas_afectadas": 114,
+   "viviendas_destruidas": 2
   },
   "Lomas de Sargentillo": {
    "afectadas": 476,
@@ -963,7 +963,7 @@
    "afectadas": 410,
    "albergados": 0,
    "damnificadas": 191,
-   "eventos": 49,
+   "eventos": 50,
    "fallecidos": 1,
    "familias": 280,
    "familias_afectadas": 192,
@@ -1038,20 +1038,20 @@
   "Piñas": {
    "afectadas": 15,
    "albergados": 0,
-   "damnificadas": 1,
-   "eventos": 36,
+   "damnificadas": 8,
+   "eventos": 37,
    "fallecidos": 1,
-   "familias": 6,
+   "familias": 8,
    "familias_afectadas": 5,
    "familias_albergadas": 0,
-   "familias_damnificadas": 1,
+   "familias_damnificadas": 3,
    "ha_afectadas": 0,
    "ha_perdidas": 0,
    "heridos": 0,
-   "impactadas": 16,
+   "impactadas": 23,
    "nombre_sngr": "Piñas",
    "provincia": "El Oro",
-   "viviendas_afectadas": 6,
+   "viviendas_afectadas": 8,
    "viviendas_destruidas": 0
   },
   "Playas": {
@@ -1416,22 +1416,22 @@
    "viviendas_destruidas": 335
   },
   "Santa Rosa": {
-   "afectadas": 926,
+   "afectadas": 932,
    "albergados": 0,
-   "damnificadas": 973,
-   "eventos": 31,
+   "damnificadas": 970,
+   "eventos": 34,
    "fallecidos": 1,
-   "familias": 1285,
-   "familias_afectadas": 686,
+   "familias": 1287,
+   "familias_afectadas": 688,
    "familias_albergadas": 0,
    "familias_damnificadas": 599,
    "ha_afectadas": 0,
    "ha_perdidas": 0,
    "heridos": 0,
-   "impactadas": 1899,
-   "nombre_sngr": "Santa Rosa",
+   "impactadas": 1902,
+   "nombre_sngr": "SantaRosa",
    "provincia": "El Oro",
-   "viviendas_afectadas": 976,
+   "viviendas_afectadas": 978,
    "viviendas_destruidas": 0
   },
   "Santo Domingo": {
@@ -1587,13 +1587,13 @@
    "viviendas_destruidas": 0
   }
  },
- "corte": "2026-12-18 19:48",
+ "corte": "2026-12-18 23:47",
  "evento": "Evento El Niño 2026 (lluvias desde el 29 de agosto de 2026)",
  "fuentes": {
   "El Oro": {
-   "corte": "2026-12-15 16:03",
-   "sitrep": 34,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_34_Lluvias_El_Oro_29082026_al_15122026_16h03.pdf"
+   "corte": "2026-12-18 23:47",
+   "sitrep": 35,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_35_Lluvias_El_Oro_29082026_al_18122026_23h47.pdf"
   },
   "Esmeraldas": {
    "corte": "2026-12-18 19:00",
