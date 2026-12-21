@@ -695,22 +695,22 @@
    "viviendas_destruidas": 85
   },
   "Machala": {
-   "afectadas": 3725,
+   "afectadas": 3811,
    "albergados": 0,
-   "damnificadas": 10483,
-   "eventos": 22,
+   "damnificadas": 10626,
+   "eventos": 23,
    "fallecidos": 1,
-   "familias": 9212,
-   "familias_afectadas": 1983,
+   "familias": 9316,
+   "familias_afectadas": 2026,
    "familias_albergadas": 0,
-   "familias_damnificadas": 7229,
+   "familias_damnificadas": 7290,
    "ha_afectadas": 14.5,
    "ha_perdidas": 6.0,
    "heridos": 0,
-   "impactadas": 14208,
+   "impactadas": 14437,
    "nombre_sngr": "Machala",
    "provincia": "El Oro",
-   "viviendas_afectadas": 5022,
+   "viviendas_afectadas": 5102,
    "viviendas_destruidas": 0
   },
   "Manta": {
@@ -961,22 +961,22 @@
    "viviendas_destruidas": 605
   },
   "Pasaje": {
-   "afectadas": 410,
+   "afectadas": 430,
    "albergados": 0,
    "damnificadas": 191,
    "eventos": 50,
    "fallecidos": 1,
-   "familias": 280,
-   "familias_afectadas": 192,
+   "familias": 300,
+   "familias_afectadas": 212,
    "familias_albergadas": 0,
    "familias_damnificadas": 88,
    "ha_afectadas": 15.0,
    "ha_perdidas": 4.82,
    "heridos": 0,
-   "impactadas": 601,
+   "impactadas": 621,
    "nombre_sngr": "Pasaje",
    "provincia": "El Oro",
-   "viviendas_afectadas": 264,
+   "viviendas_afectadas": 284,
    "viviendas_destruidas": 3
   },
   "Pedernales": {
@@ -1173,7 +1173,7 @@
    "afectadas": 1944,
    "albergados": 0,
    "damnificadas": 2489,
-   "eventos": 43,
+   "eventos": 44,
    "fallecidos": 0,
    "familias": 2084,
    "familias_afectadas": 502,
@@ -1247,13 +1247,13 @@
   },
   "Salinas": {
    "afectadas": 1137,
-   "albergados": 17,
+   "albergados": 23,
    "damnificadas": 215,
    "eventos": 35,
    "fallecidos": 0,
    "familias": 278,
    "familias_afectadas": 223,
-   "familias_albergadas": 5,
+   "familias_albergadas": 7,
    "familias_damnificadas": 55,
    "ha_afectadas": 0.14,
    "ha_perdidas": 0,
@@ -1417,22 +1417,22 @@
    "viviendas_destruidas": 351
   },
   "Santa Rosa": {
-   "afectadas": 932,
+   "afectadas": 972,
    "albergados": 0,
    "damnificadas": 970,
    "eventos": 34,
    "fallecidos": 1,
-   "familias": 1287,
-   "familias_afectadas": 688,
+   "familias": 1307,
+   "familias_afectadas": 708,
    "familias_albergadas": 0,
    "familias_damnificadas": 599,
    "ha_afectadas": 0,
    "ha_perdidas": 0,
    "heridos": 0,
-   "impactadas": 1902,
+   "impactadas": 1942,
    "nombre_sngr": "SantaRosa",
    "provincia": "El Oro",
-   "viviendas_afectadas": 978,
+   "viviendas_afectadas": 998,
    "viviendas_destruidas": 0
   },
   "Santo Domingo": {
@@ -1475,13 +1475,13 @@
   },
   "Sucre": {
    "afectadas": 3740,
-   "albergados": 148,
+   "albergados": 164,
    "damnificadas": 1662,
    "eventos": 20,
    "fallecidos": 0,
    "familias": 2793,
    "familias_afectadas": 2078,
-   "familias_albergadas": 41,
+   "familias_albergadas": 45,
    "familias_damnificadas": 715,
    "ha_afectadas": 0.04,
    "ha_perdidas": 41.0,
@@ -1584,22 +1584,22 @@
    "impactadas": 8,
    "nombre_sngr": "Zaruma",
    "provincia": "El Oro",
-   "viviendas_afectadas": 2,
+   "viviendas_afectadas": 3,
    "viviendas_destruidas": 0
   }
  },
- "corte": "2026-12-20 15:20",
+ "corte": "2026-12-21 12:14",
  "evento": "Evento El Niño 2026 (lluvias desde el 29 de agosto de 2026)",
  "fuentes": {
   "El Oro": {
-   "corte": "2026-12-18 23:47",
-   "sitrep": 35,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_35_Lluvias_El_Oro_29082026_al_18122026_23h47.pdf"
+   "corte": "2026-12-21 12:14",
+   "sitrep": 36,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep-No-36-Lluvias-El-Oro-29082026-al-21122026-1.pdf"
   },
   "Esmeraldas": {
-   "corte": "2026-12-20 12:41",
-   "sitrep": 99,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe_de_Situacion_Provincial_Lluvias_El_Nino_No_99_Esmeraldas_20_12_2026_12H41.pdf"
+   "corte": "2026-12-21 10:34",
+   "sitrep": 100,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe_de_Situacion_Provincial_Lluvias_El_Nino_No_100_Esmeraldas_21_12_2026_10H34.pdf"
   },
   "Guayas": {
    "corte": "2026-12-20 15:20",
@@ -1627,9 +1627,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.30-SDTO_17122026_15h07.pdf"
   },
   "nacional": {
-   "corte": "2026-12-20 22:05",
-   "sitrep": 157,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_157_Lluvias_29082026_al_20122026_22h05.pdf"
+   "corte": "2026-12-21 11:24",
+   "sitrep": 158,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_158_Lluvias_29082026_al_21122026_11h24.pdf"
   }
  }
 }
