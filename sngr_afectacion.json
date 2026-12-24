@@ -103,41 +103,41 @@
    "viviendas_destruidas": 0
   },
   "Baba": {
-   "afectadas": 2856,
+   "afectadas": 2916,
    "albergados": 0,
    "damnificadas": 17537,
-   "eventos": 35,
+   "eventos": 36,
    "fallecidos": 0,
-   "familias": 14515,
-   "familias_afectadas": 2285,
+   "familias": 14540,
+   "familias_afectadas": 2310,
    "familias_albergadas": 0,
    "familias_damnificadas": 12230,
    "ha_afectadas": 0,
    "ha_perdidas": 0,
    "heridos": 0,
-   "impactadas": 20393,
+   "impactadas": 20453,
    "nombre_sngr": "Baba",
    "provincia": "Los Ríos",
-   "viviendas_afectadas": 7700,
+   "viviendas_afectadas": 7725,
    "viviendas_destruidas": 1
   },
   "Babahoyo": {
-   "afectadas": 23125,
-   "albergados": 179,
+   "afectadas": 23129,
+   "albergados": 201,
    "damnificadas": 35209,
    "eventos": 136,
    "fallecidos": 2,
-   "familias": 25743,
-   "familias_afectadas": 8024,
-   "familias_albergadas": 65,
+   "familias": 25744,
+   "familias_afectadas": 8025,
+   "familias_albergadas": 73,
    "familias_damnificadas": 17719,
    "ha_afectadas": 3572.39,
    "ha_perdidas": 5495.8,
    "heridos": 0,
-   "impactadas": 58334,
+   "impactadas": 58338,
    "nombre_sngr": "Babahoyo",
    "provincia": "Los Ríos",
-   "viviendas_afectadas": 4090,
+   "viviendas_afectadas": 4091,
    "viviendas_destruidas": 12
   },
   "Balao": {
@@ -217,20 +217,20 @@
    "viviendas_destruidas": 67
   },
   "Buena Fe": {
-   "afectadas": 40,
+   "afectadas": 48,
    "albergados": 0,
    "damnificadas": 132,
    "eventos": 7,
    "fallecidos": 0,
-   "familias": 52,
-   "familias_afectadas": 9,
+   "familias": 54,
+   "familias_afectadas": 11,
    "familias_albergadas": 0,
    "familias_damnificadas": 43,
-   "ha_afectadas": 0,
-   "ha_perdidas": 0,
+   "ha_afectadas": 1.0,
+   "ha_perdidas": 7.0,
    "heridos": 0,
-   "impactadas": 172,
-   "nombre_sngr": "Buena Fe",
+   "impactadas": 180,
+   "nombre_sngr": "BuenaFe",
    "provincia": "Los Ríos",
    "viviendas_afectadas": 16,
    "viviendas_destruidas": 1
@@ -768,38 +768,38 @@
    "viviendas_destruidas": 1713
   },
   "Mocache": {
-   "afectadas": 395,
+   "afectadas": 511,
    "albergados": 94,
    "damnificadas": 213,
    "eventos": 11,
    "fallecidos": 3,
-   "familias": 228,
-   "familias_afectadas": 158,
+   "familias": 240,
+   "familias_afectadas": 170,
    "familias_albergadas": 30,
    "familias_damnificadas": 70,
-   "ha_afectadas": 0,
-   "ha_perdidas": 0,
+   "ha_afectadas": 1.5,
+   "ha_perdidas": 25.0,
    "heridos": 10,
-   "impactadas": 608,
+   "impactadas": 724,
    "nombre_sngr": "Mocache",
    "provincia": "Los Ríos",
    "viviendas_afectadas": 68,
    "viviendas_destruidas": 5
   },
   "Montalvo": {
-   "afectadas": 416,
+   "afectadas": 414,
    "albergados": 36,
    "damnificadas": 5810,
    "eventos": 22,
    "fallecidos": 0,
-   "familias": 4744,
-   "familias_afectadas": 133,
+   "familias": 5120,
+   "familias_afectadas": 509,
    "familias_albergadas": 11,
    "familias_damnificadas": 4611,
-   "ha_afectadas": 0,
-   "ha_perdidas": 0,
+   "ha_afectadas": 1524.0,
+   "ha_perdidas": 652.5,
    "heridos": 0,
-   "impactadas": 6226,
+   "impactadas": 6224,
    "nombre_sngr": "Montalvo",
    "provincia": "Los Ríos",
    "viviendas_afectadas": 313,
@@ -1339,13 +1339,13 @@
   },
   "San Vicente": {
    "afectadas": 10442,
-   "albergados": 429,
+   "albergados": 236,
    "damnificadas": 2127,
    "eventos": 15,
    "fallecidos": 17,
    "familias": 8962,
    "familias_afectadas": 8315,
-   "familias_albergadas": 92,
+   "familias_albergadas": 79,
    "familias_damnificadas": 647,
    "ha_afectadas": 16.65,
    "ha_perdidas": 0,
@@ -1376,22 +1376,22 @@
    "viviendas_destruidas": 187
   },
   "Santa Elena": {
-   "afectadas": 9946,
+   "afectadas": 9966,
    "albergados": 180,
    "damnificadas": 450,
-   "eventos": 132,
+   "eventos": 133,
    "fallecidos": 4,
-   "familias": 3287,
-   "familias_afectadas": 3120,
+   "familias": 3297,
+   "familias_afectadas": 3130,
    "familias_albergadas": 52,
    "familias_damnificadas": 167,
    "ha_afectadas": 2.79,
    "ha_perdidas": 77.9,
    "heridos": 0,
-   "impactadas": 10396,
+   "impactadas": 10416,
    "nombre_sngr": "Santa Elena",
    "provincia": "Santa Elena",
-   "viviendas_afectadas": 2919,
+   "viviendas_afectadas": 2939,
    "viviendas_destruidas": 7
   },
   "Santa Lucía": {
@@ -1434,13 +1434,13 @@
   },
   "Santo Domingo": {
    "afectadas": 297,
-   "albergados": 20,
+   "albergados": 18,
    "damnificadas": 149,
    "eventos": 112,
    "fallecidos": 5,
    "familias": 153,
    "familias_afectadas": 102,
-   "familias_albergadas": 5,
+   "familias_albergadas": 4,
    "familias_damnificadas": 51,
    "ha_afectadas": 0,
    "ha_perdidas": 0,
@@ -1472,7 +1472,7 @@
   },
   "Sucre": {
    "afectadas": 3740,
-   "albergados": 164,
+   "albergados": 131,
    "damnificadas": 1662,
    "eventos": 20,
    "fallecidos": 0,
@@ -1585,7 +1585,7 @@
    "viviendas_destruidas": 0
   }
  },
- "corte": "2026-12-22 17:24",
+ "corte": "2026-12-23 15:38",
  "evento": "Evento El Niño 2026 (lluvias desde el 29 de agosto de 2026)",
  "fuentes": {
   "El Oro": {
@@ -1604,9 +1604,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_59_Lluvias_Guayas_29082026_al_22122026_18h00.pdf"
   },
   "Los Ríos": {
-   "corte": "2026-12-22 16:34",
-   "sitrep": 52,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_52_Lluvias_Los_Rios_29082026_al_22122026_16h34.pdf"
+   "corte": "2026-12-23 14:10",
+   "sitrep": 53,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_53_Lluvias_Los_Rios_29082026_al_23122026_14h10.pdf"
   },
   "Manabí": {
    "corte": "2026-12-18 19:38",
@@ -1614,9 +1614,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No-42-Manabi-29082026-al-18122026-19h30.pdf"
   },
   "Santa Elena": {
-   "corte": "2026-12-22 17:24",
-   "sitrep": 44,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_44_Lluvias_Santa_Elena_29082026_al_22122026_17h24.pdf"
+   "corte": "2026-12-23 15:38",
+   "sitrep": 45,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_45_Lluvias_Santa_Elena_29082026_al_23122026_15h38.pdf"
   },
   "Santo Domingo de los Tsáchilas": {
    "corte": "2026-12-17 15:07",
@@ -1624,9 +1624,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.30-SDTO_17122026_15h07.pdf"
   },
   "nacional": {
-   "corte": "2026-12-22 15:02",
-   "sitrep": 161,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_161_Lluvias_29082026_al_22122026_15h02.pdf"
+   "corte": "2026-12-23 15:47",
+   "sitrep": 163,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_163_Lluvias_29082026_al_23122026_15h47.pdf"
   }
  }
 }
