@@ -1,10 +1,7 @@
 {
  "avisos": [
-  "Guayas: no se pudo leer el informe (ValueError: No se encontró la fila «Total general» del informe.); se conservan los datos anteriores.",
-  "Manabí: 2 Tosagua",
-  "Manabí: 15 Pajan",
-  "Manabí: la suma de «afectadas» (26359) no coincide con el total del informe (35734)",
-  "Manabí: la suma de «damnificadas» (11054) no coincide con el total del informe (14861)"
+  "Manabí: no se pudo leer el informe (ValueError: No se encontró la fila «Total general» del informe.); se conservan los datos anteriores.",
+  "Guayas: no se pudo leer el informe (ValueError: No se encontró la fila «Total general» del informe.); se conservan los datos anteriores."
  ],
  "cantones": {
   "24 de Mayo": {
