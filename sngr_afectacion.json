@@ -1,7 +1,7 @@
 {
  "avisos": [
   "Manabí: no se pudo leer el informe (ValueError: No se encontró la fila «Total general» del informe.); se conservan los datos anteriores.",
-  "Guayas: Gnral. Antonio Elizalde (Bucay)",
+  "Guayas: Gnral. AntonioElizalde (Bucay)",
   "Guayas: la suma de «afectadas» (78408) no coincide con el total del informe (78608)",
   "Guayas: la suma de «damnificadas» (56427) no coincide con el total del informe (56609)"
  ],
@@ -39,7 +39,7 @@
    "ha_perdidas": 837.0,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Alfredo Baquerizo Moreno (Jujan)",
+   "nombre_sngr": "AlfredoBaquerizoMoreno(Jujan)",
    "provincia": "Guayas",
    "viviendas_afectadas": 2517,
    "viviendas_destruidas": 2441
@@ -305,7 +305,7 @@
    "ha_perdidas": 0,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Crnel. Marcelino Maridueña",
+   "nombre_sngr": "Crnel. MarcelinoMaridueña",
    "provincia": "Guayas",
    "viviendas_afectadas": 1,
    "viviendas_destruidas": 17
@@ -381,7 +381,7 @@
    "ha_perdidas": 8.6,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "El Empalme",
+   "nombre_sngr": "ElEmpalme",
    "provincia": "Guayas",
    "viviendas_afectadas": 2,
    "viviendas_destruidas": 5
@@ -533,7 +533,7 @@
    "ha_perdidas": 35.0,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Isidro Ayora",
+   "nombre_sngr": "IsidroAyora",
    "provincia": "Guayas",
    "viviendas_afectadas": 0,
    "viviendas_destruidas": 8
@@ -1008,7 +1008,7 @@
    "ha_perdidas": 69.0,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Pedro Carbo",
+   "nombre_sngr": "PedroCarbo",
    "provincia": "Guayas",
    "viviendas_afectadas": 557,
    "viviendas_destruidas": 1620
@@ -1274,7 +1274,7 @@
    "ha_perdidas": 1607.52,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Salitre (urbina Jado)",
+   "nombre_sngr": "Salitre (urbinaJado)",
    "provincia": "Guayas",
    "viviendas_afectadas": 2577,
    "viviendas_destruidas": 1541
@@ -1293,7 +1293,7 @@
    "ha_perdidas": 591.1,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Samboron dón",
+   "nombre_sngr": "Samborondon",
    "provincia": "Guayas",
    "viviendas_afectadas": 1,
    "viviendas_destruidas": 0
@@ -1407,7 +1407,7 @@
    "ha_perdidas": 376.85,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Santa Lucia",
+   "nombre_sngr": "SantaLucia",
    "provincia": "Guayas",
    "viviendas_afectadas": 304,
    "viviendas_destruidas": 351
@@ -1464,7 +1464,7 @@
    "ha_perdidas": 76.0,
    "heridos": 0,
    "impactadas": 0,
-   "nombre_sngr": "Simón Bolivar",
+   "nombre_sngr": "Simon Bolivar",
    "provincia": "Guayas",
    "viviendas_afectadas": 0,
    "viviendas_destruidas": 573
@@ -1584,7 +1584,7 @@
    "viviendas_destruidas": 0
   }
  },
- "corte": "2026-12-25 15:32",
+ "corte": "2026-12-26 10:48",
  "evento": "Evento El Niño 2026 (lluvias desde el 29 de agosto de 2026)",
  "fuentes": {
   "El Oro": {
@@ -1598,9 +1598,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe_de_Situacion_Provincial_Lluvias_El_Nino_No_103_Esmeraldas_24_12_2026_14H36.pdf"
   },
   "Guayas": {
-   "corte": "2026-12-25 15:32",
-   "sitrep": 62,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_62_Lluvias_Guayas_29082026_al_25122026_15h32.pdf"
+   "corte": "2026-12-26 10:48",
+   "sitrep": 63,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_63_Lluvias_Guayas_29082026_al_26122026_13h30.pdf"
   },
   "Los Ríos": {
    "corte": "2026-12-23 14:10",
