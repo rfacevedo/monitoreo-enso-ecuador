@@ -66,13 +66,13 @@
   },
   "Atacames": {
    "afectadas": 1491,
-   "albergados": 240,
+   "albergados": 300,
    "damnificadas": 6348,
    "eventos": 25,
    "fallecidos": 4,
    "familias": 3245,
    "familias_afectadas": 617,
-   "familias_albergadas": 77,
+   "familias_albergadas": 97,
    "familias_damnificadas": 2628,
    "ha_afectadas": 0.64,
    "ha_perdidas": 96.0,
@@ -123,13 +123,13 @@
   },
   "Babahoyo": {
    "afectadas": 23129,
-   "albergados": 210,
+   "albergados": 205,
    "damnificadas": 35209,
    "eventos": 136,
    "fallecidos": 2,
    "familias": 25744,
    "familias_afectadas": 8025,
-   "familias_albergadas": 77,
+   "familias_albergadas": 75,
    "familias_damnificadas": 17719,
    "ha_afectadas": 3572.39,
    "ha_perdidas": 5495.8,
@@ -446,13 +446,13 @@
   },
   "Esmeraldas": {
    "afectadas": 2742,
-   "albergados": 364,
+   "albergados": 446,
    "damnificadas": 15327,
    "eventos": 114,
    "fallecidos": 14,
    "familias": 9723,
    "familias_afectadas": 1412,
-   "familias_albergadas": 116,
+   "familias_albergadas": 160,
    "familias_damnificadas": 8311,
    "ha_afectadas": 0.91,
    "ha_perdidas": 20.0,
@@ -750,13 +750,13 @@
   },
   "Milagro": {
    "afectadas": 4234,
-   "albergados": 118,
+   "albergados": 17,
    "damnificadas": 2834,
    "eventos": 98,
    "fallecidos": 0,
    "familias": 3487,
    "familias_afectadas": 1506,
-   "familias_albergadas": 39,
+   "familias_albergadas": 6,
    "familias_damnificadas": 1981,
    "ha_afectadas": 163.0,
    "ha_perdidas": 130.0,
@@ -1624,9 +1624,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.30-SDTO_17122026_15h07.pdf"
   },
   "nacional": {
-   "corte": "2026-12-27 19:30",
-   "sitrep": 170,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_170_Lluvias_29082026_al_27122026_19h30.pdf"
+   "corte": "2026-12-28 17:00",
+   "sitrep": 171,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_171_Lluvias_29082026_al_28122026_15h42.pdf"
   }
  }
 }
