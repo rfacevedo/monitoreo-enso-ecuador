@@ -1,7 +1,7 @@
 {
  "avisos": [
   "Manabí: no se pudo leer el informe (ValueError: No se encontró la fila «Total general» del informe.); se conservan los datos anteriores.",
-  "Guayas: Gnral. Antonio Elizalde (Bucay)",
+  "Guayas: Gnral. Antonio Elizalde (bucay)",
   "Guayas: la suma de «impactadas» (82226) no coincide con el total del informe (82426)",
   "Guayas: la suma de «afectadas» (59342) no coincide con el total del informe (59524)",
   "Guayas: la suma de «damnificadas» (22884) no coincide con el total del informe (22902)"
@@ -40,7 +40,7 @@
    "ha_perdidas": 1431.0,
    "heridos": 0,
    "impactadas": 6732,
-   "nombre_sngr": "Alfredo Baquerizo Moreno (Jujan)",
+   "nombre_sngr": "Alfredo Baquerizo Moreno (jujan)",
    "provincia": "Guayas",
    "viviendas_afectadas": 2441,
    "viviendas_destruidas": 0
@@ -123,13 +123,13 @@
   },
   "Babahoyo": {
    "afectadas": 23173,
-   "albergados": 158,
+   "albergados": 162,
    "damnificadas": 35209,
    "eventos": 145,
    "fallecidos": 2,
    "familias": 25755,
    "familias_afectadas": 8036,
-   "familias_albergadas": 59,
+   "familias_albergadas": 60,
    "familias_damnificadas": 17719,
    "ha_afectadas": 3572.39,
    "ha_perdidas": 5495.8,
@@ -446,7 +446,7 @@
   },
   "Esmeraldas": {
    "afectadas": 3054,
-   "albergados": 730,
+   "albergados": 726,
    "damnificadas": 18955,
    "eventos": 120,
    "fallecidos": 14,
@@ -486,7 +486,7 @@
    "afectadas": 8342,
    "albergados": 0,
    "damnificadas": 3028,
-   "eventos": 203,
+   "eventos": 205,
    "fallecidos": 10,
    "familias": 4006,
    "familias_afectadas": 2804,
@@ -847,7 +847,7 @@
    "afectadas": 1223,
    "albergados": 0,
    "damnificadas": 172,
-   "eventos": 37,
+   "eventos": 38,
    "fallecidos": 0,
    "familias": 447,
    "familias_afectadas": 392,
@@ -1294,7 +1294,7 @@
    "ha_perdidas": 5213.4,
    "heridos": 0,
    "impactadas": 3302,
-   "nombre_sngr": "Samboron dón",
+   "nombre_sngr": "Samboron don",
    "provincia": "Guayas",
    "viviendas_afectadas": 1,
    "viviendas_destruidas": 1
@@ -1465,7 +1465,7 @@
    "ha_perdidas": 350.0,
    "heridos": 0,
    "impactadas": 2774,
-   "nombre_sngr": "Simón Bolivar",
+   "nombre_sngr": "Simon Bolivar",
    "provincia": "Guayas",
    "viviendas_afectadas": 573,
    "viviendas_destruidas": 0
@@ -1548,13 +1548,13 @@
   },
   "Vinces": {
    "afectadas": 9178,
-   "albergados": 48,
+   "albergados": 51,
    "damnificadas": 15502,
    "eventos": 31,
    "fallecidos": 0,
    "familias": 8514,
    "familias_afectadas": 2384,
-   "familias_albergadas": 18,
+   "familias_albergadas": 19,
    "familias_damnificadas": 6130,
    "ha_afectadas": 489.75,
    "ha_perdidas": 1771.25,
@@ -1585,7 +1585,7 @@
    "viviendas_destruidas": 0
   }
  },
- "corte": "2026-12-30 16:14",
+ "corte": "2026-12-31 11:55",
  "evento": "Evento El Niño 2026 (lluvias desde el 29 de agosto de 2026)",
  "fuentes": {
   "El Oro": {
@@ -1599,9 +1599,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe_de_Situacion_Provincial_Lluvias_El_Nino_No_106_Esmeraldas_30_12_2026_14H00.pdf"
   },
   "Guayas": {
-   "corte": "2026-12-30 14:22",
-   "sitrep": 66,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_66_Lluvias_Guayas_29082026_al_30122026_14h40.pdf"
+   "corte": "2026-12-31 11:55",
+   "sitrep": 67,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_67_Lluvias_Guayas_29082026_al_31122026_11h55.pdf"
   },
   "Los Ríos": {
    "corte": "2026-12-29 17:18",
@@ -1624,9 +1624,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.36-SDTO_29082026_al_30122026_14h34.pdf"
   },
   "nacional": {
-   "corte": "2026-12-30 15:58",
-   "sitrep": 175,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_175_Lluvias_29082026_al_30122026_15h58.pdf"
+   "corte": "2026-12-31 12:09",
+   "sitrep": 176,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_176_Lluvias_29082026_al_31122026_12h09.pdf"
   }
  }
 }
