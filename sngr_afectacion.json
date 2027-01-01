@@ -1,6 +1,7 @@
 {
  "avisos": [
   "Manabí: no se pudo leer el informe (ValueError: No se encontró la fila «Total general» del informe.); se conservan los datos anteriores.",
+  "Santa Elena: no se pudo leer el informe (ValueError: No se encontró la sección «Detalle de afectaciones por cantones».); se conservan los datos anteriores.",
   "Guayas: Gnral. Antonio Elizalde (bucay)",
   "Guayas: la suma de «impactadas» (82226) no coincide con el total del informe (82426)",
   "Guayas: la suma de «afectadas» (59342) no coincide con el total del informe (59524)",
@@ -446,13 +447,13 @@
   },
   "Esmeraldas": {
    "afectadas": 3054,
-   "albergados": 726,
+   "albergados": 822,
    "damnificadas": 18955,
    "eventos": 120,
    "fallecidos": 14,
    "familias": 11812,
    "familias_afectadas": 1539,
-   "familias_albergadas": 248,
+   "familias_albergadas": 279,
    "familias_damnificadas": 10273,
    "ha_afectadas": 0.97,
    "ha_perdidas": 45.0,
@@ -1624,9 +1625,9 @@
    "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/Informe-de-Situacion-Lluvias-El-Nino-No.36-SDTO_29082026_al_30122026_14h34.pdf"
   },
   "nacional": {
-   "corte": "2026-12-31 12:09",
-   "sitrep": 176,
-   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_176_Lluvias_29082026_al_31122026_12h09.pdf"
+   "corte": "2026-12-31 15:07",
+   "sitrep": 177,
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_177_Lluvias_29082026_al_31122026_15h07.pdf"
   }
  }
 }
